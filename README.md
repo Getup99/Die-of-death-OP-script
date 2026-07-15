@@ -1,2 +1,2 @@
-# Die-of-death-OP-script
+# DeltaX. - lua
 Do in AI
